@@ -3,43 +3,43 @@ import { Headphones } from 'lucide-react';
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100 flex flex-col items-center p-4 md:p-8">
+    <main className="min-h-screen bg-pink-50/40 text-slate-800 flex flex-col items-center p-4 md:p-8">
       <div className="max-w-3xl w-full space-y-8 mt-8 md:mt-12">
         
         {/* Header Section */}
         <div className="text-center space-y-2">
-          <h1 className="text-4xl font-extrabold tracking-tight text-blue-500">
+          <h1 className="text-4xl font-extrabold tracking-tight text-pink-600">
             Dev Speedread
           </h1>
         </div>
 
         {/* Input Bar Card */}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 md:p-6 shadow-xl">
+        <div className="bg-white border border-pink-100 rounded-xl p-4 md:p-6 shadow-sm shadow-pink-100/50">
           <div className="flex flex-col sm:flex-row gap-3">
             <input 
               type="url" 
               placeholder="Paste tech article URL" 
-              className="flex-1 bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition duration-200 placeholder:text-slate-600"
+              className="flex-1 bg-pink-50/30 border border-pink-100 rounded-lg px-4 py-3 text-sm text-slate-700 focus:outline-none focus:border-pink-500 focus:ring-1 focus:ring-pink-500 transition duration-200 placeholder:text-pink-300"
             />
-            <button className="bg-blue-600 hover:bg-blue-700 text-white font-medium text-sm px-6 py-3 rounded-lg transition duration-200 active:scale-[0.98]">
+            <button className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-sm px-6 py-3 rounded-lg transition duration-200 active:scale-[0.98]">
               Generate Now
             </button>
           </div>
         </div>
 
-        {/* Summary Output Pane*/}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 md:p-6 space-y-4 shadow-xl">
-          <div className="flex justify-between items-center border-b border-slate-800 pb-4">
+        {/* Summary Output Pane */}
+        <div className="bg-white border border-pink-100 rounded-xl p-5 md:p-6 space-y-4 shadow-sm shadow-pink-100/50">
+          <div className="flex justify-between items-center border-b border-pink-50 pb-4">
             <div className="space-y-0.5">
-              <h2 className="text-base font-semibold text-blue-400">Key Insights</h2>
-              <p className="text-xs text-slate-500">Extracted and optimized text</p>
+              <h2 className="text-base font-semibold text-pink-700">Key Insights</h2>
+              <p className="text-xs text-pink-400">Extracted and optimized text</p>
             </div>
-            <button className="text-xs px-4 py-2 rounded-lg font-medium border bg-slate-950 border-slate-800 text-slate-300 hover:bg-slate-800 transition flex items-center gap-2">
-              <Headphones size={15} className="text-blue-400" />
+            <button className="text-xs px-4 py-2 rounded-lg font-medium border border-pink-100 bg-pink-50/40 text-pink-700 hover:bg-pink-50 transition flex items-center gap-2">
+              <Headphones size={15} className="text-pink-600" />
               Listen Summary
             </button>
           </div>
-          <p className="text-sm md:text-base text-slate-300 leading-relaxed whitespace-pre-line">
+          <p className="text-sm md:text-base text-slate-600 leading-relaxed whitespace-pre-line">
             This is where the AI-generated summary will appear.
           </p>
         </div>
