@@ -1,24 +1,18 @@
 'use client';
-
 import { useState } from 'react';
 import Image from "next/image";
 import { Headphones } from 'lucide-react';
-
 export default function Home() {
-  // 1. Local States - React virtual properties handle garna
   const [url, setUrl] = useState('');
   const [summary, setSummary] = useState('');
   const [loading, setLoading] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
-
-  // 2. Fetch Module - Backend standard route call garna
   const handleProcess = async () => {
     if (!url) return;
     setLoading(true);
     setSummary('');
-    if (window.speechSynthesis) window.speechSynthesis.cancel(); // active sounds clear garne
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
     setIsPlaying(false);
-
     try {
       const res = await fetch('/api/process', {
         method: 'POST',
@@ -40,7 +34,6 @@ export default function Home() {
     }
   };
 
-  // 3. Audio Speech Synthesis Controller
   const handleVoice = () => {
     if (!summary) return;
 
@@ -48,7 +41,7 @@ export default function Home() {
       window.speechSynthesis.pause();
       setIsPlaying(false);
     } else {
-      if (window.speechSynthesis.isPaused()) {
+      if (window.speechSynthesis.ispaused()) {
         window.speechSynthesis.resume();
       } else {
         const utterance = new SpeechSynthesisUtterance(summary);
